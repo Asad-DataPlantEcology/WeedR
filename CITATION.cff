@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use WeedR, please cite it as below."
+title: "WeedR — Reproducible R Infrastructure for Advancing Weed Science"
+abstract: "An open-source R curriculum and toolkit for reproducible, decision-ready weed-science analysis: dose-response, resistance index, competition and economic thresholds, resistance simulation, and weed ecology."
+type: software
+authors:
+  - family-names: Asaduzzaman
+    given-names: Md
+    name-suffix: "(Asad)"
+    affiliation: "Gulbali Institute, School of Agricultural, Environmental and Veterinary Sciences, Charles Sturt University, Wagga Wagga, NSW, Australia"
+    email: masaduzzaman@csu.edu.au
+repository-code: "https://github.com/Asad-DataPlantEcology/WeedR"
+url: "https://github.com/Asad-DataPlantEcology/WeedR"
+license: MIT
+license-url: "https://github.com/Asad-DataPlantEcology/WeedR/blob/main/LICENSE"
+keywords:
+  - weed science
+  - herbicide resistance
+  - dose-response
+  - reproducible research
+  - R
+  - ggplot2
