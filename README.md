@@ -34,6 +34,8 @@ If you use WeedR in teaching, research or reports, please cite it (see [`CITATIO
 
 Start with the **core** module, then move to the **advanced** script when you want more depth.
 
+> **Module 5 (Resistance index)** has no separate core script — it is delivered through `worked_examples/example_5_resistance_index.R` and `advanced/scripts/Module5A_resistance_index.R`.
+
 ---
 
 ## What's in this repository
@@ -46,16 +48,13 @@ WeedR/
 ├── guides/             Module guides & example-graph PDFs + Quick Reference card
 ├── advanced/
 │   ├── scripts/        Advanced scripts (Modules 1A–5A) + all-figures ggplot
-│   ├── guides/         Advanced guides (PDF + editable Word), incl. Resistance Index
-│   └── figures/        Advanced example figures
+│   └── guides/         Advanced guides (PDF), incl. Resistance Index
 ├── worked_examples/    Fully worked examples 1–5 (shared variable names) + figures
-├── references/         Key references & supporting materials
-├── presentations/      Workshop decks (Weed Management; WeedR Project & Training)
+├── references/         Key references & supporting materials + figures
 ├── LICENSE                     MIT (code)
 ├── LICENSE-CC-BY-4.0.txt       CC BY 4.0 (content & data)
 ├── CONTRIBUTING.md
-├── CITATION.cff
-└── HOW_TO_UPLOAD_TO_GITHUB.md  Step-by-step upload guide
+└── CITATION.cff
 ```
 
 > **Note:** Speaker notes are **not** included in this repository — they are distributed separately.
@@ -88,6 +87,6 @@ Everything runs **offline** once the packages are installed, and on a modest lap
 ## Licence summary
 
 - **Code** (`.R` scripts): MIT — use, modify and redistribute freely, keep the notice.
-- **Content & data** (datasets, guides, figures, slides): CC BY 4.0 — use and adapt freely **with attribution** to the author above.
+- **Content & data** (datasets, guides, figures): CC BY 4.0 — use and adapt freely **with attribution** to the author above.
 
 You keep ownership of any data you contribute; sharing is always your choice.
